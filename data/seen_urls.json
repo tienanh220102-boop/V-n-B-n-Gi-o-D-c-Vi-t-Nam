@@ -1079,8 +1079,23 @@
       "so_hieu": "96/2026/TT-BGDĐT",
       "ten": "Quy định về kiểm định viên giáo dục đại học và giáo dục nghề nghiệp",
       "marked_at": "2026-12-03T20:57:32"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220500": {
+      "so_hieu": "03/2026/VBHN-NQ-HĐND",
+      "ten": "Quy định chế độ, chính sách cho học sinh và giáo viên trong các cuộc thi, kỳ thi",
+      "marked_at": "2026-12-04T10:35:52"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220501": {
+      "so_hieu": "02/2026/VBHN-NQ-HĐND",
+      "ten": "Quy định mức chi kinh phí tập huấn, bồi dưỡng giáo viên và cán bộ quản lý cơ sở ",
+      "marked_at": "2026-12-04T10:35:52"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220502": {
+      "so_hieu": "01/2026/VBHN-NQ-HĐND",
+      "ten": "Quy định nội dung và mức chi cho các kỳ thi, cuộc thi, hội thi trong lĩnh vực gi",
+      "marked_at": "2026-12-04T10:35:52"
     }
   },
-  "last_run": "2026-12-03T20:57:32",
-  "total_sent": 216
+  "last_run": "2026-12-04T10:35:52",
+  "total_sent": 219
 }
