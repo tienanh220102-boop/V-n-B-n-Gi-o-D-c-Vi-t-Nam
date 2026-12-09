@@ -1094,8 +1094,13 @@
       "so_hieu": "01/2026/VBHN-NQ-HĐND",
       "ten": "Quy định nội dung và mức chi cho các kỳ thi, cuộc thi, hội thi trong lĩnh vực gi",
       "marked_at": "2026-12-04T10:35:52"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220548": {
+      "so_hieu": "615/TB-VPCP",
+      "ten": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp triển khai chương",
+      "marked_at": "2026-12-09T10:41:47"
     }
   },
-  "last_run": "2026-12-09T00:00:19",
-  "total_sent": 219
+  "last_run": "2026-12-09T10:41:47",
+  "total_sent": 220
 }
