@@ -1099,8 +1099,18 @@
       "so_hieu": "615/TB-VPCP",
       "ten": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp triển khai chương",
       "marked_at": "2026-12-09T10:41:47"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220558": {
+      "so_hieu": "2399/QĐ-TTg",
+      "ten": "Phê duyệt Đề án “Phát triển đội ngũ nhà giáo và cán bộ quản lý cơ sở giáo dục mầ",
+      "marked_at": "2026-12-10T16:33:01"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220559": {
+      "so_hieu": "15/2026/VBHN-TT-BGDĐT",
+      "ten": "Ban hành Quy chế thi chọn học sinh giỏi cấp quốc gia",
+      "marked_at": "2026-12-10T16:33:01"
     }
   },
-  "last_run": "2026-12-10T01:23:08",
-  "total_sent": 220
+  "last_run": "2026-12-10T16:33:01",
+  "total_sent": 222
 }
