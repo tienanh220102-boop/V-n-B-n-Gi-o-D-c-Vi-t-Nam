@@ -1129,8 +1129,13 @@
       "so_hieu": "102/2026/TT-BGDĐT",
       "ten": "Hướng dẫn tổ chức, tham dự thi kỹ năng nghề các cấp trong nước và quốc tế",
       "marked_at": "2026-12-14T12:59:04"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220649": {
+      "so_hieu": "2438/QĐ-TTg",
+      "ten": "Phê duyệt Đề cương lập điều chỉnh Quy hoạch Hệ thống trung tâm giáo dục quốc phò",
+      "marked_at": "2026-12-15T10:40:48"
     }
   },
-  "last_run": "2026-12-14T12:59:04",
-  "total_sent": 226
+  "last_run": "2026-12-15T10:40:48",
+  "total_sent": 227
 }
