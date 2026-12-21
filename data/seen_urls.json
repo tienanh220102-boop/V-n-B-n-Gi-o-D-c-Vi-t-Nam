@@ -1379,8 +1379,13 @@
       "so_hieu": "25/2026/VBHN-TT-BYT",
       "ten": "Hướng dẫn quản lý đối tượng được cơ sở trợ giúp xã hội cung cấp dịch vụ công tác",
       "marked_at": "2026-12-21T04:36:05"
+    },
+    "https://vanban.chinhphu.vn/?pageid=27160&docid=220747": {
+      "so_hieu": "638/TB-VPCP",
+      "ten": "Kết luận của Phó Thủ tướng Chính phủ Lê Tiến Châu tại cuộc họp về tình hình, tiế",
+      "marked_at": "2026-12-21T12:44:58"
     }
   },
-  "last_run": "2026-12-21T04:36:05",
-  "total_sent": 276
+  "last_run": "2026-12-21T12:44:58",
+  "total_sent": 277
 }
